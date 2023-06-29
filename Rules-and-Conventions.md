@@ -17,3 +17,10 @@
 
 ## Conventions (flexible)
 - Tab should be 4 spaces.
+- Class memeber parameter should start with `f` (field).
+- Class member method name should start with upper case.
+- Local parameter name should start with lower case.
+- Iteration
+- Number of
+- Counting
+- 
