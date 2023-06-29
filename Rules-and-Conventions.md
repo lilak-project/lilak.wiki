@@ -16,11 +16,12 @@
 - Container class must inherit LKContainer or class that inherit LKContainer.
 
 ## Conventions (flexible)
-- Tab should be 4 spaces.
-- Class memeber parameter should start with `f` (field).
-- Class member method name should start with upper case.
-- Local parameter name should start with lower case.
-- Iteration
-- Number of
-- Counting
-- 
+
+### Naming
+- Class name should have naming of `[project-initial]`+`[job-name]`: ex) `LKRun`
+- Task class name should end with `Task`. ex) `LKCalibrationTask`
+- Class memeber parameter should start with `f` (field) and second letter is recommanded to be capital. ex) `fDataValue`
+- Class member method name should start with upper case: ex) `GetDataValue()`
+- Local parameter name should start with lower case: ex) `dataValue`
+- Defining parameter for iteration-index should have naming of `i`+`[iterating object]`: ex) `iDataValue`
+- Defining parameter for number-of-objects should have naming of `num`+`[iterating object]s` : `numDataValues`
