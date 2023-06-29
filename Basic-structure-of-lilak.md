@@ -32,7 +32,7 @@ lilak
     └── macros
 ```
 ---
-### Top directory lilak
+# Top directory lilak
 - CMakeList.txt for cmake.
 - configure.sh script configures cmake options and sub-projects to add. run with `./configure.sh`.
 - data directory is the default directory for writting root file
@@ -45,7 +45,7 @@ lilak
   - geometry : geometry classes mostly created for track container classes.
   - tool : other tools such as fitter and pulse generator.
 
-### Project
+# Project
 Project directories are the separate part of lilak repository. Users may create directory or clone project into top directory of lilak. The source files for the project must be contained in one of following sub-directories:
 - container
 - detector
