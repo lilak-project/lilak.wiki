@@ -1,6 +1,9 @@
 ### [Conventions](https://github.com/lilak-project/lilak/wiki/Rules-and-Conventions)
-### [Basic structure](https://github.com/lilak-project/lilak/wiki/Basic-structure-of-lilak)
+### [Structure](https://github.com/lilak-project/lilak/wiki/Basic-structure-of-lilak)
+### [Build](https://github.com/lilak-project/lilak/wiki/Build)
 
-### [Task](https://github.com/lilak-project/lilak/wiki/Logger)
-### [Run](https://github.com/lilak-project/lilak/wiki/Run)
+### [Task](https://github.com/lilak-project/lilak/wiki/LKLogger)
 ### [Parameter](https://github.com/lilak-project/lilak/wiki/Parameter-Conatainer)
+### [Run](https://github.com/lilak-project/lilak/wiki/LKRun)
+### [Task](https://github.com/lilak-project/lilak/wiki/LKTask)
+### [Container](https://github.com/lilak-project/lilak/wiki/LKContainer)
