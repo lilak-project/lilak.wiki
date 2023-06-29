@@ -1,6 +1,6 @@
 `LKLogger` class is logger manager for lilak. It contains 7 different categories and can print out to logger file with/without printing out to the screen. In general, `LKLogger` should be used inside all the project tasks and containers.
 
-### Categories:
+# Categories
 - `cout` : This is equilivalent to `std::cout`
 - `test`
 - `info`
@@ -9,7 +9,7 @@
 - `error`
 - `debug` : `debug` category is special as it prints out line number and full file path. One can copy and paste line just after `vim` command, to open and go directly to the line where message was produced.  
 
-### Type
+# Type
 There are two logger types. 
 
 First logger type is lilak logger made to use inside the task and container class, where they have a member `fName`. Macros for this type start with keyword `lk` :
@@ -32,12 +32,7 @@ Second logger type is general logger where you can use them anywhere. Macros for
 `e_error`,
 `e_debug`
 
-
-
-## General usage
-
-
-
+# General usage
 
 Follwing macro print out 7 different logger message to the screen and to the file `testing_logger.log`.
 The macro `lk_logger(logger_file_name)` creates logger file. Note that the logger also works withougt the logger file. 
@@ -74,7 +69,7 @@ error> This is message using e_error
 root [1]
 ```
 
-## Turning all messages off
+# Turning all messages off
 
 Using `lk_set_message(false)` will turn all the message off.
 
@@ -104,7 +99,7 @@ Log file is set: testing_logger.log
 root [1]
 ```
 
-## Turning categories on/off
+# Turning categories on/off
 
 One can set message from specific categories on or off using `lk_set_[category](true/false)`.
 
