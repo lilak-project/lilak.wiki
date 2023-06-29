@@ -46,10 +46,9 @@ lilak
   - tool : other tools such as fitter and pulse generator.
 
 # Project
-Project directories are the separate part of lilak repository. Users may create directory or clone project into top directory of lilak. The source files for the project must be contained in one of following sub-directories:
+Project directories are the separate part of lilak repository. Users may create directory or clone project into top directory of lilak. Project must contain one of following sub-directories:
 - container
 - detector
 - task
 - tool
 - geant4
-Users do not have to create CMakeLists.txt since CMakeLists.txt files for each project are created from configure.sh.
