@@ -33,11 +33,11 @@ lilak
 ```
 ---
 # Top directory lilak
-- CMakeList.txt for cmake.
-- configure.sh script configures cmake options and sub-projects to add. run with `./configure.sh`.
-- data directory is the default directory for writting root file
+- `CMakeList.txt` for cmake.
+- `configure.sh` script configures cmake options and projects. Run with `./configure.sh`.
+- data directory is the default directory for writing root file.
 - log directory contains cmake scripts and some of the compiled information. It does not need to be touched in general.  
-- macros directory contain rootlogon.C script for loading lilak lib, and dummy_class_writter. macros/dummy_class_writter directory contains macros for creating dummy lilak classes.
+- macros directory contain `rootlogon.C` script for loading lilak lib, and dummy_class_writter. macros/dummy_class_writter directory contains macros for creating dummy lilak classes.
 - source directory contains all the source and header files for lilak. Below are short descriptions for each sub-directories.
   - base : stearing classes
   - container : data container classes
@@ -51,4 +51,3 @@ Project directories are the separate part of lilak repository. Users may create 
 - detector
 - task
 - tool
-- geant4
