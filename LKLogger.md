@@ -1,17 +1,46 @@
 `LKLogger` class is logger manager for lilak. It contains 7 different categories and can print out to logger file with/without printing out to the screen. In general, `LKLogger` should be used inside all the project tasks and containers.
 
-## General usage
-
-The categories are:
-- `cout`
+### Categories:
+- `cout` : This is equilivalent to `std::cout`
 - `test`
 - `info`
 - `list(0)` : list catches an list index and print out using the index 
 - `warning`
 - `error`
-- `debug`
+- `debug` : `debug` category is special as it prints out line number and full file path. One can copy and paste line just after `vim` command, to open and go directly to the line where message was produced.  
 
-Follwing script print out 7 different logger message to the screen and to the file `testing_logger.log`.
+### Type
+There are two logger types. 
+
+First logger type is lilak logger made to use inside the task and container class, where they have a member `fName`. Macros for this type start with keyword `lk` :
+
+`lk_cout`,
+`lk_test`,
+`lk_info`,
+`lk_list(0)`,
+`lk_warning`,
+`lk_error`,
+`lk_debug`
+
+Second logger type is general logger where you can use them anywhere. Macros for this type start with keyword `e` :
+
+`e_cout`,
+`e_test`,
+`e_info`,
+`e_list(0)`,
+`e_warning`,
+`e_error`,
+`e_debug`
+
+
+
+## General usage
+
+
+
+
+Follwing macro print out 7 different logger message to the screen and to the file `testing_logger.log`.
+The macro `lk_logger(logger_file_name)` creates logger file. Note that the logger also works withougt the logger file. 
 
 ```cc
 #include "LKLogger.h"
@@ -45,7 +74,7 @@ error> This is message using e_error
 root [1]
 ```
 
-## Turning all message off
+## Turning all messages off
 
 Using `lk_set_message(false)` will turn all the message off.
 
@@ -77,6 +106,8 @@ root [1]
 
 ## Turning categories on/off
 
+One can set message from specific categories on or off using `lk_set_[category](true/false)`.
+
 ```cc
 #include "LKLogger.h"
 
@@ -106,6 +137,8 @@ output:
 root [0]
 Processing run_logger.C...
 Log file is set: testing_logger.log
+This is message using e_cout
+info> This is message using e_info
 root [1]
 ```
 
