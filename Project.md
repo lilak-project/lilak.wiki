@@ -9,6 +9,4 @@ Source files of the project must be contained one of following sub-directories:
 - tool
 - geant4
 
-Put source and header files to corresponding directory, and they will be added to lilak library when one runs `configure.sh`.
-
-`configure.sh` macro ...
+Put source and header files to corresponding directory, and they will be added to lilak library when `configure.sh` is called.
