@@ -10,6 +10,6 @@ Stear
 
 Project
 1. [Project](https://github.com/lilak-project/lilak/wiki/Project)
-1. [Dummy Class](https://github.com/lilak-project/lilak/wiki/Dummy-Class)
+1. [Dummy Class Writer](https://github.com/lilak-project/lilak/wiki/Dummy-Class-Writer)
 1. [Task](https://github.com/lilak-project/lilak/wiki/LKTask)
 1. [Container](https://github.com/lilak-project/lilak/wiki/LKContainer)
