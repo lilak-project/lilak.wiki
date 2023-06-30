@@ -32,7 +32,7 @@ lilak
     └── macros
 ```
 ---
-# Top directory lilak
+# Top directory of lilak
 - `CMakeList.txt` for cmake.
 - `configure.sh` script configures cmake options and projects. Run with `./configure.sh`.
 - data directory is the default directory for writing root file.
